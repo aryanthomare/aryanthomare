@@ -1,6 +1,6 @@
 ### 👋 Hi, I'm Aryan Thomare
 
-I am a Computer Engineering student at the University of Michigan specializing in **machine learning**, **embedded systems**, and **data engineering**. My work spans quantitative ML research, high-performance Python development, and hardware–software integration.
+I am an Associate Engineer in the AI Lab at Derivative Path and a University of Michigan Computer Engineering graduate, specializing in **machine learning**, **embedded systems**, and **data engineering**. My work spans quantitative ML research, high-performance Python development, and hardware–software integration.
 
 ---
 
@@ -17,6 +17,10 @@ I am a Computer Engineering student at the University of Michigan specializing i
 ---
 
 ## Experience
+
+**Associate Engineer, AI Lab — Derivative Path**  
+- Shipped a full-stack derivatives pricing agent in Python and .NET, automating first-pass responses to 45% of inbound emails.  
+- Built a client and deal management platform with automated CRM synchronization, replacing manual lead entry across internal systems.
 
 **Machine Learning Intern — Derivative Path**  
 - Built neural network architectures to model credit risk and approximate xVA metrics.  
