@@ -54,6 +54,5 @@ I am an Associate Engineer in the AI Lab at Derivative Path and a University of 
 ---
 
 ## Interests
-Machine learning engineering • Embedded systems • Quantitative modeling • Automation • Hardware–software integration
-
+Machine learning engineering • Embedded systems • Quantitative modeling • Automation
 Feel free to explore my work or reach out for collaborations.
